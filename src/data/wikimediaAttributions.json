@@ -1,0 +1,62 @@
+﻿[
+  {
+    "key": "ahar-cenotaphs",
+    "localFile": "/media/sourced/ahar-cenotaphs.jpg",
+    "title": "File:Udaipur, Ahar, cenotaphs (9710634777).jpg",
+    "artist": "Arian Zwegers from Brussels, Belgium",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Udaipur,_Ahar,_cenotaphs_(9710634777).jpg",
+    "width": 1200,
+    "height": 800
+  },
+  {
+    "key": "bahubali-hills",
+    "localFile": "/media/sourced/bahubali-hills.jpg",
+    "title": "File:Aerial View of Bahubali Hill and Badi Lake (edit).jpg",
+    "artist": "Wikimedia Commons contributor (Category:Badi Lake)",
+    "license": "Creative Commons — verify individual file page before commercial release",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Bahubali_Hill_and_Badi_Lake_(edit).jpg",
+    "width": 1400,
+    "height": 457
+  },
+  {
+    "key": "badi-lake",
+    "localFile": "/media/sourced/badi-lake.jpg",
+    "title": "File:Badi Lake.jpg",
+    "artist": "Wikimedia Commons contributor (Category:Badi Lake)",
+    "license": "Creative Commons — verify individual file page before commercial release",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Badi_Lake.jpg",
+    "width": 1200,
+    "height": 800
+  },
+  {
+    "key": "menar-wetland",
+    "localFile": "/media/sourced/menar-wetland.jpg",
+    "title": "File:White-tailedLapwingMenarUdaipur.jpg",
+    "artist": "Sarusscape",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:White-tailedLapwingMenarUdaipur.jpg",
+    "width": 1200,
+    "height": 800
+  },
+  {
+    "key": "gulab-bagh",
+    "localFile": "/media/sourced/gulab-bagh.jpg",
+    "title": "File:GulabBagh.jpg",
+    "artist": "Vishal0soni",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GulabBagh.jpg",
+    "width": 1200,
+    "height": 2133
+  },
+  {
+    "key": "jagdish-temple-ext",
+    "localFile": "/media/sourced/jagdish-temple-ext.jpg",
+    "title": "File:Jagdish_Temple_Udaipur.jpg",
+    "artist": "Wikimedia Commons contributor (Wikipedia lead image)",
+    "license": "Creative Commons — verify individual file page before commercial release",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jagdish_Temple,_Udaipur",
+    "width": 1200,
+    "height": 1800
+  }
+]

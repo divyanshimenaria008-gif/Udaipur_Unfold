@@ -1,0 +1,146 @@
+/* Compact Navbar & Footer Logo */
+.blogo-compact {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.48rem;
+  color: var(--cocoa);
+}
+
+.blogo-compact__mark {
+  overflow: visible;
+  flex-shrink: 0;
+}
+
+.blogo-compact--anim .bl-wave,
+.blogo-compact--anim .bl-u {
+  stroke-dasharray: 80;
+  stroke-dashoffset: 80;
+  animation: drawLogo 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.blogo-compact--anim .bl-u {
+  animation-delay: 0.12s;
+}
+
+.blogo-compact--anim .bl-sun {
+  transform-origin: 29px 17px;
+  transform: scale(0.4);
+  opacity: 0;
+  animation: popLogo 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) 0.2s forwards;
+}
+
+.blogo-compact--anim .bl-palace {
+  opacity: 0;
+  transform: translateY(3px);
+  animation: riseLogo 0.5s ease 0.32s forwards;
+}
+
+.blogo-compact--anim .bl-crown {
+  transform-origin: 14.5px 12px;
+  transform: scale(0.3) rotate(-14deg);
+  opacity: 0;
+  animation: popCrown 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.45s forwards;
+}
+
+.blogo-compact--anim .bl-spark {
+  transform-origin: 41px 12.4px;
+  transform: scale(0);
+  animation: popLogo 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) 0.65s forwards;
+}
+
+.blogo-compact__text {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.28rem;
+  white-space: nowrap;
+}
+
+.blogo-compact__u {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #b85f7c;
+}
+
+.blogo-compact__sub {
+  font-family: var(--font-hand);
+  font-size: 1.38rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--cocoa);
+}
+
+/* Primary Hero Reference Artwork (clean rounded scrapbook frame, zero awkward cutoffs) */
+.blogo-hero {
+  position: relative;
+  width: min(460px, 84vw);
+  border-radius: 26px;
+  overflow: hidden;
+  padding: 6px;
+  background: radial-gradient(circle at 50% 45%, rgba(235, 175, 192, 0.4), rgba(81, 64, 71, 0.55));
+  box-shadow: 0 20px 55px rgba(38, 22, 29, 0.42);
+}
+
+.blogo-hero__img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 20px;
+}
+
+.blogo-hero--anim {
+  opacity: 0;
+  transform: scale(0.92) translateY(14px);
+  animation: emblemEnter 0.9s cubic-bezier(0.34, 1.56, 0.64, 1) 0.1s forwards;
+}
+
+/* Die-cut sticker badge version */
+.blogo-sticker {
+  width: 190px;
+  border-radius: 16px;
+  padding: 6px;
+  background: #fffdf9;
+  box-shadow: 0 12px 26px rgba(81, 64, 71, 0.18);
+  transform: rotate(-4deg);
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.blogo-sticker:hover {
+  transform: rotate(0deg) scale(1.04);
+}
+
+.blogo-sticker img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+@keyframes drawLogo {
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes popLogo {
+  to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes popCrown {
+  to { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+
+@keyframes riseLogo {
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes emblemEnter {
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .blogo-compact--anim *,
+  .blogo-hero--anim {
+    animation: none !important;
+    opacity: 1 !important;
+    stroke-dashoffset: 0 !important;
+    transform: none !important;
+  }
+}

@@ -1,0 +1,239 @@
+.home-scrap {
+  background: var(--cream);
+}
+
+.shero {
+  position: relative;
+  height: 162vh;
+  background: linear-gradient(160deg, var(--cream) 0%, var(--muted-blush) 54%, #f7e4b2 100%);
+}
+
+.shero--reduced {
+  height: 92svh;
+}
+
+.shero__sticky {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 4.5rem;
+}
+
+.shero__frame {
+  position: absolute;
+  inset: clamp(5.2rem, 9vh, 6.2rem) clamp(1.2rem, 6vw, 7rem) clamp(1.8rem, 4vh, 3rem);
+  overflow: hidden;
+  border-radius: 26px;
+  border: 10px solid #fffdf9;
+  box-shadow: 0 26px 60px rgba(81, 64, 71, 0.18);
+  background: var(--dusty-rose);
+  will-change: inset, border-radius;
+}
+
+.shero--reduced .shero__frame {
+  inset: 4.5rem 0 0;
+  border: none;
+  border-radius: 0;
+}
+
+.shero__photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 44%;
+  filter: saturate(1.05) brightness(0.9);
+  will-change: transform;
+}
+
+.shero__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(243, 213, 217, 0.12) 0%,
+    rgba(81, 64, 71, 0.24) 55%,
+    rgba(81, 64, 71, 0.52) 100%
+  );
+}
+
+.shero__pol {
+  position: absolute;
+  z-index: 4;
+  width: clamp(135px, 14vw, 195px);
+  text-align: center;
+}
+
+.shero__pol img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  margin-bottom: 0.45rem;
+}
+
+.shero__pol span {
+  font-size: 1.15rem;
+  color: var(--cocoa);
+}
+
+.shero__pol--left {
+  left: clamp(0.8rem, 2.5vw, 3.2rem);
+  bottom: clamp(2.5rem, 9vh, 6.5rem);
+  transform: rotate(-7deg);
+}
+
+.shero__pol--right {
+  right: clamp(0.8rem, 2.5vw, 3.2rem);
+  top: clamp(6.5rem, 15vh, 9.5rem);
+  transform: rotate(6.5deg);
+}
+
+.shero__copy {
+  position: relative;
+  z-index: 5;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.shero__badge-row {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.shero__title {
+  font-family: var(--font-display);
+  font-size: var(--text-hero);
+  font-weight: 700;
+  line-height: 0.92;
+  letter-spacing: -0.025em;
+  color: #fff;
+  text-shadow: 0 8px 34px rgba(81, 64, 71, 0.46);
+}
+
+.shero__title span {
+  color: var(--butter-yellow);
+}
+
+.shero__sub {
+  font-family: var(--font-hand);
+  font-size: clamp(1.35rem, 2.4vw, 2rem);
+  color: #fff;
+  text-shadow: 0 3px 14px rgba(81, 64, 71, 0.45);
+}
+
+.shero__cue {
+  margin-top: 0.5rem;
+}
+
+.intro-sec {
+  padding-block: var(--section-pad);
+}
+
+.intro-sec__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: clamp(2.5rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+.intro-sec__collage {
+  position: relative;
+  min-height: 410px;
+}
+
+.intro-sec__p1 {
+  width: min(360px, 85%);
+  transform: rotate(-3.5deg);
+}
+
+.intro-sec__p1 img {
+  aspect-ratio: 4 / 3;
+}
+
+.intro-sec__p2 {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: min(320px, 78%);
+  transform: rotate(3.2deg);
+}
+
+.intro-sec__p2 img {
+  aspect-ratio: 16 / 9;
+}
+
+.intro-sec__p1 span,
+.intro-sec__p2 span {
+  display: block;
+  text-align: center;
+  margin-top: 0.5rem;
+  font-size: 1.25rem;
+}
+
+.preview-sec {
+  padding-block: var(--section-pad);
+}
+
+.preview-sec__head {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.preview-sec__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(1.4rem, 2.5vw, 2.2rem);
+  align-items: start;
+}
+
+.preview-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.preview-card__img {
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.preview-card__meta h3 {
+  font-family: var(--font-display);
+  font-size: 1.22rem;
+  color: var(--cocoa);
+}
+
+.preview-card__meta p {
+  font-size: 1.1rem;
+  color: var(--cocoa-soft);
+}
+
+@media (max-width: 1024px) {
+  .preview-sec__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .shero__pol {
+    display: none;
+  }
+}
+
+@media (max-width: 860px) {
+  .intro-sec__grid {
+    grid-template-columns: 1fr;
+  }
+  .intro-sec__collage {
+    min-height: 350px;
+  }
+  .preview-sec__grid {
+    grid-template-columns: 1fr;
+    max-width: 380px;
+    margin-inline: auto;
+  }
+}

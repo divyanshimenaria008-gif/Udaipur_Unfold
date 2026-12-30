@@ -1,0 +1,15 @@
+/*
+ * =============================================================================
+ * UNIFIED SCRAPBOOK TYPOGRAPHY — STRICTLY 3 FONT FAMILIES
+ * =============================================================================
+ * 1. Display Headings:     Fredoka (bubbly, rounded, playful & refined)
+ * 2. Handwritten Accents:  Caveat (postcards, tape notes, date stamps)
+ * 3. Body Text & UI:       Nunito Sans (soft, clean, effortlessly readable)
+ * =============================================================================
+ */
+
+:root {
+  --font-display: 'Fredoka', system-ui, -apple-system, sans-serif;
+  --font-hand: 'Caveat', cursive;
+  --font-body: 'Nunito Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}

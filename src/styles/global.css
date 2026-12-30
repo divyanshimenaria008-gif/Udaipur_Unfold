@@ -1,0 +1,305 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: auto; /* Prevents smooth-scroll races during route changes */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-color: var(--cream);
+  color: var(--cocoa);
+  font-family: var(--font-body);
+  line-height: 1.62;
+  background-image: radial-gradient(rgba(81, 64, 71, 0.08) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2.5px solid var(--strawberry-deep);
+  outline-offset: 4px;
+}
+
+::selection {
+  background: var(--dusty-rose);
+  color: var(--cocoa);
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding-inline: var(--gutter);
+}
+
+/* Warm Pastel Section Backgrounds (zero mint / zero green) */
+.page-cream {
+  background-color: var(--cream);
+  background-image: radial-gradient(rgba(184, 95, 124, 0.12) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+.page-blush {
+  background-color: #f4dde2;
+  background-image: radial-gradient(rgba(184, 95, 124, 0.12) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+.page-peach {
+  background-color: #f2dfc8;
+  background-image: radial-gradient(rgba(81, 64, 71, 0.09) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+.page-butter {
+  background-color: #f7e4b2;
+  background-image: radial-gradient(rgba(81, 64, 71, 0.085) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+.page-lavender {
+  background-color: #eadff3;
+  background-image: radial-gradient(rgba(81, 64, 71, 0.085) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+/* Typography helpers */
+.display-xl {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  line-height: 1.03;
+  letter-spacing: -0.02em;
+  color: var(--cocoa);
+}
+
+.display-lg {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  line-height: 1.08;
+  color: var(--cocoa);
+}
+
+.display-md {
+  font-family: var(--font-display);
+  font-size: var(--text-md);
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--cocoa);
+}
+
+.hand-note {
+  font-family: var(--font-hand);
+  font-size: var(--text-hand);
+  font-weight: 600;
+  line-height: 1.22;
+  color: var(--strawberry-deep);
+}
+
+.body-text {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: 1.65;
+  color: var(--cocoa-soft);
+}
+
+/* Sticker pills (zero mint!) */
+.sticker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.34rem 0.92rem;
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--cocoa);
+  background: var(--dusty-rose);
+  box-shadow: 0 3px 10px rgba(81, 64, 71, 0.08);
+}
+
+.sticker--rose { background: var(--dusty-rose); }
+.sticker--yellow { background: var(--butter-yellow); }
+.sticker--peach { background: var(--warm-peach); }
+.sticker--lavender { background: var(--soft-lavender); }
+.sticker--blush { background: var(--muted-blush); }
+.sticker--cream { background: #fff; border: 1.5px solid var(--dusty-rose); }
+
+/* Tactile buttons */
+.btn-cute {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.82rem 1.7rem;
+  border-radius: 999px;
+  background: var(--strawberry-deep);
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 600;
+  box-shadow: 0 8px 20px rgba(184, 95, 124, 0.3);
+  transition: transform 0.32s var(--ease-bounce), background-color 0.25s ease;
+}
+
+.btn-cute:hover {
+  transform: translateY(-2px) scale(1.03);
+  background: var(--cocoa);
+}
+
+.btn-cute--yellow {
+  background: var(--butter-yellow);
+  color: var(--cocoa);
+  box-shadow: 0 8px 18px rgba(196, 157, 74, 0.28);
+}
+
+.btn-cute--yellow:hover {
+  background: #edc56a;
+  color: var(--cocoa);
+}
+
+.btn-cute--cocoa {
+  background: var(--cocoa);
+  color: var(--cream);
+}
+
+.btn-cute--cocoa:hover {
+  background: var(--strawberry-deep);
+}
+
+/* Polaroid frame */
+.polaroid {
+  position: relative;
+  background: #fffdf9;
+  padding: 11px 11px 18px;
+  border-radius: 8px;
+  box-shadow: 0 14px 32px rgba(81, 64, 71, 0.12);
+  transition: transform 0.45s var(--ease-bounce), box-shadow 0.35s ease;
+}
+
+.polaroid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.polaroid:hover {
+  transform: translateY(-5px) rotate(0deg) !important;
+  box-shadow: 0 22px 42px rgba(81, 64, 71, 0.16);
+}
+
+/* Washi tape (zero mint!) */
+.tape {
+  position: relative;
+}
+
+.tape::before {
+  content: '';
+  position: absolute;
+  top: -11px;
+  left: 50%;
+  width: 82px;
+  height: 22px;
+  transform: translateX(-50%) rotate(-3deg);
+  background: rgba(245, 213, 139, 0.88);
+  box-shadow: 0 2px 5px rgba(81, 64, 71, 0.08);
+  z-index: 4;
+  pointer-events: none;
+  border-radius: 1px;
+}
+
+.tape--rose::before { background: rgba(235, 175, 192, 0.9); transform: translateX(-50%) rotate(2.5deg); }
+.tape--peach::before { background: rgba(232, 201, 165, 0.92); transform: translateX(-50%) rotate(-2deg); }
+.tape--lavender::before { background: rgba(217, 200, 232, 0.92); transform: translateX(-50%) rotate(2.8deg); }
+.tape--yellow::before { background: rgba(245, 213, 139, 0.9); transform: translateX(-50%) rotate(-2.4deg); }
+
+.torn-divider {
+  width: 100%;
+  height: 34px;
+  display: block;
+  margin-top: -1px;
+  pointer-events: none;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--dusty-rose);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--strawberry-deep);
+}
+
+/* Map markers (warm rose, peach, yellow, lavender — NO green!) */
+.leaflet-container {
+  background: var(--cream) !important;
+  font-family: var(--font-body) !important;
+}
+
+.udaipur-marker {
+  position: relative;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.udaipur-marker__dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--strawberry-deep);
+  border: 2.5px solid #fff;
+  box-shadow: 0 3px 10px rgba(81, 64, 71, 0.35);
+}
+
+.udaipur-marker--hidden .udaipur-marker__dot { background: #c98f5c; }
+.udaipur-marker--food .udaipur-marker__dot { background: #dba83d; }
+.udaipur-marker--experience .udaipur-marker__dot { background: #9b7bb8; }
+.udaipur-marker--active .udaipur-marker__dot { transform: scale(1.4); }
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

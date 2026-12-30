@@ -1,0 +1,112 @@
+.pportal {
+  position: relative;
+  height: 140vh;
+  background: linear-gradient(180deg, var(--from-bg) 0%, var(--to-bg) 100%);
+  overflow-x: clip;
+}
+
+.pportal--reduced {
+  height: auto;
+  padding-block: 4.5rem;
+}
+
+.pportal__sticky {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.pportal--reduced .pportal__sticky {
+  position: relative;
+  height: auto;
+  min-height: 55svh;
+}
+
+.pportal__frame {
+  position: relative;
+  width: min(68vw, 760px);
+  height: min(72vh, 580px);
+  overflow: hidden;
+  border: 10px solid #fff;
+  box-shadow: 0 28px 65px rgba(81, 64, 71, 0.2);
+  will-change: transform, border-radius;
+}
+
+.pportal--reduced .pportal__frame {
+  border-radius: 18px;
+}
+
+.pportal__frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  will-change: transform;
+}
+
+.pportal__soft-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(81, 64, 71, 0.14) 0%, rgba(81, 64, 71, 0.48) 100%);
+}
+
+.pportal__next-veil {
+  position: absolute;
+  inset: 0;
+  background: var(--to-bg);
+  pointer-events: none;
+}
+
+.pportal__content {
+  position: relative;
+  z-index: 4;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 1.5rem;
+}
+
+.pportal__hand {
+  font-family: var(--font-hand);
+  font-size: clamp(1.5rem, 2.4vw, 2.1rem);
+  color: #fff;
+  text-shadow: 0 2px 12px rgba(81, 64, 71, 0.45);
+  transform: rotate(-3deg);
+}
+
+.pportal__title {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 5.8vw, 4.6rem);
+  font-weight: 700;
+  line-height: 1;
+  color: #fff;
+  text-shadow: 0 6px 26px rgba(81, 64, 71, 0.45);
+}
+
+.pportal__hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.92);
+  text-shadow: 0 2px 10px rgba(81, 64, 71, 0.45);
+}
+
+@media (max-width: 768px) {
+  .pportal {
+    height: 120vh;
+  }
+  .pportal__frame {
+    width: 88vw;
+    height: 58vh;
+  }
+}

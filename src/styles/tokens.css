@@ -1,0 +1,42 @@
+:root {
+  /* =====================================================================
+     REFINED WARM PASTEL SCRAPBOOK PALETTE (Zero mint / zero green)
+     ===================================================================== */
+  --dusty-rose: #ebafc0;
+  --muted-blush: #f3d5d9;
+  --butter-yellow: #f5d58b;
+  --warm-peach: #e8c9a5;
+  --soft-lavender: #d9c8e8;
+  --cream: #f8ebdd;
+  --cocoa: #514047;
+  --cocoa-soft: rgba(81, 64, 71, 0.78);
+  --cocoa-faint: rgba(81, 64, 71, 0.14);
+
+  /* Compatibility semantic aliases */
+  --baby-pink: var(--dusty-rose);
+  --soft-blush: var(--muted-blush);
+  --warm-vanilla: var(--cream);
+  --strawberry-pink: #d9829d;
+  --strawberry-deep: #b85f7c;
+
+  /* Expressive Fluid Typography */
+  --text-hero: clamp(3rem, 8.6vw, 7rem);
+  --text-xl: clamp(2.35rem, 5.4vw, 4.5rem);
+  --text-lg: clamp(1.85rem, 3.8vw, 3.1rem);
+  --text-md: clamp(1.35rem, 2.2vw, 1.9rem);
+  --text-hand: clamp(1.25rem, 2vw, 1.75rem);
+  --text-body: clamp(0.95rem, 1.04vw, 1.04rem);
+
+  /* Layout */
+  --container-max: 1300px;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --section-pad: clamp(4rem, 7vw, 6.8rem);
+
+  /* Easing */
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Layers */
+  --z-nav: 80;
+  --z-menu: 95;
+}

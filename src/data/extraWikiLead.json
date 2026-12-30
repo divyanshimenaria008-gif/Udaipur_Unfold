@@ -1,0 +1,23 @@
+﻿[
+    {
+        "file":  "public/images/udaipur/sajjangarh-summit.jpg",
+        "title":  "Monsoon_Palace.jpg",
+        "url":  "https://en.wikipedia.org/wiki/Monsoon_Palace",
+        "w":  872,
+        "h":  1349
+    },
+    {
+        "file":  "public/images/udaipur/lake-pichola-day.jpg",
+        "title":  "Udaipur_Lake_India.JPG",
+        "url":  "https://en.wikipedia.org/wiki/Lake_Pichola",
+        "w":  1200,
+        "h":  795
+    },
+    {
+        "file":  "public/images/udaipur/fateh-sagar-day.jpg",
+        "title":  "Fatehsagar_nehrugarden.jpg",
+        "url":  "https://en.wikipedia.org/wiki/Fateh_Sagar_Lake",
+        "w":  800,
+        "h":  532
+    }
+]
