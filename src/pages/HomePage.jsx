@@ -86,7 +86,7 @@ export default function HomePage() {
 
           <div ref={copyRef} className="shero__copy container">
             <div className="shero__badge-row">
-              <TravelStamp label="UDAIPUR" sub="24.5° N · 73.7° E" color="#B85F7C" />
+              <TravelStamp label="UDAIPUR" color="#B85F7C" />
               <SunSticker size={52} rotate={8} delay={0.18} />
               <PaperPlaneDoodle size={44} style={{ transform: 'rotate(-8deg)' }} />
             </div>
@@ -184,7 +184,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* CORRECT SEQUENCE: Homepage -> 1. Landmarks (/udaipur) */}
+      {/* CORRECT SEQUENCE: Homepage -> Landmarks (/udaipur) */}
       <ScrollPortal
         image="/images/udaipur/city-palace-day.jpg"
         alt="Daytime City Palace framed by trees"
